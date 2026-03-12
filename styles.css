@@ -1,0 +1,44 @@
+body {
+    text-align: center;
+}
+
+.search-box {
+    margin: 20px;
+    display:flex;
+    justify-content:center;
+    gap:10px;
+    font-size: 16px;
+}
+
+input {
+    padding: 10px 15px;
+    width: 200px;
+    font-size: 16px;
+}
+
+button {
+    padding: 14px 55px;
+    cursor: pointer;
+}
+
+.recipes-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, 250px);
+    justify-content: center;
+    gap: 20px;
+}
+
+.card {
+    width: 250px;
+    border-radius: 10px;
+    transition: 0.2s;
+}
+
+.card:hover {
+    transform: scale(1.05);
+}
+
+.card img{
+    width:100%;
+    border-radius:10px;
+}
